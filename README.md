@@ -12,7 +12,7 @@
   <a href="web/contribute.md">貢獻素材</a>
 </p>
 
-[![探索模式實際畫面，依世代瀏覽寶可夢與 3D 模型](docs/images/explore.jpg)](https://jaylooloomi.github.io/awesome-pokemon-3d/?id=252)
+[![火球鼠探索模式實際畫面，依世代瀏覽寶可夢與 3D 模型](docs/images/explore.jpg)](https://jaylooloomi.github.io/awesome-pokemon-3d/?id=155)
 
 ## 這座素材庫解決什麼問題？
 
@@ -30,7 +30,7 @@
 | #0025 | [皮卡丘 Pikachu](https://jaylooloomi.github.io/awesome-pokemon-3d/?id=25) | [025.glb](https://jaylooloomi.github.io/awesome-pokemon-3d/models/025.glb) |
 | #0252 | [木守宮 Treecko](https://jaylooloomi.github.io/awesome-pokemon-3d/?id=252) | [252.glb](https://jaylooloomi.github.io/awesome-pokemon-3d/models/252.glb) |
 
-[![專業模式實際畫面，用線框檢視模型拓撲與三角面數](docs/images/inspect.jpg)](https://jaylooloomi.github.io/awesome-pokemon-3d/?id=252)
+[![火球鼠專業模式實際畫面，用線框檢視模型拓撲與三角面數](docs/images/inspect.jpg)](https://jaylooloomi.github.io/awesome-pokemon-3d/?id=155)
 
 ## 素材與資料索引
 

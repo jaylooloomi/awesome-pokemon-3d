@@ -19,6 +19,24 @@ async function start(){
  const draw=()=>renderer.render(world,camera);
  const $=id=>document.getElementById(id);
  const [snapshot,available,species,community,types,lineage,translations]=await Promise.all(['dex.json','availability.json','species.json','community/index.json','types.json','lineage.json','translations.json'].map(u=>fetch(u.startsWith('community/')?u:'data/'+u).then(r=>r.json())));
+ const phone=matchMedia('(max-width:767px), (max-width:960px) and (max-height:500px)');
+ const body=document.body;
+ let listScroll=0;
+ function menu(open){
+  body.classList.toggle('menuOpen',open);
+  $('menu').setAttribute('aria-expanded',open);
+ }
+ function panel(id){
+  if(body.classList.contains('browsing'))listScroll=scrollY;
+  if(id==='browse' && !body.classList.contains('browsing') && !$('query').value && current.gen!==gen)changeGen(current.gen,current);
+  menu(false);
+  if(!$('resources').hidden)location.hash='dex';
+  body.classList.toggle('browsing',id==='browse');
+  for(const b of $('dock').children)b.setAttribute('aria-pressed',b.id===id);
+  setMode(id==='inspect');
+  window.scrollTo(0,id==='browse'?listScroll:0);
+  schedule();
+ }
  initLanguage();choose(localStorage.dexLanguage||'zh-TW');
 
  const paths=new Set(available.paths);
@@ -40,7 +58,7 @@ async function start(){
   orbit.setAttribute('aria-pressed',String(rotating));
   orbit.textContent=rotating?t('Ⅱ  暫停環繞'):t('▷  自動環繞');
   last=0;
-  if(rotating && root && !document.hidden && $('resources').hidden)tickId=requestAnimationFrame(tick);
+  if(!(phone.matches && body.classList.contains('browsing')) && rotating && root && !document.hidden && $('resources').hidden)tickId=requestAnimationFrame(tick);
  }
  function tick(now){
   if(now>=readyAt && controls.state===-1){
@@ -128,7 +146,7 @@ async function start(){
   }});
  }
  async function show(f){
-  axes.visible=false;materials.clear();modelUrl=null;$('download').disabled=true;$('meshes').textContent=$('tri').textContent='—';
+  axes.visible=false;materials.clear();modelUrl=null;$('getModel').disabled=$('download').disabled=true;$('meshes').textContent=$('tri').textContent='—';
   const token=++serial;vertices=null;
   cancelAnimationFrame(tickId);stage.classList.remove('scanning');
   controls.autoRotate=false;orbit.disabled=true;
@@ -136,6 +154,12 @@ async function start(){
   $('forms').disabled=!f;
   msg.hidden=false;msg.textContent=t('正在載入…');
   $('credit').replaceChildren();
+  if(!f && phone.matches){
+   const img=new Image();img.src=thumb(current.id);img.alt=current.local;
+   msg.replaceChildren(img,t('尚未配對模型 · 請見下方投稿說明'));
+   $('credit').innerHTML='<a href="#resources">'+$('libraryBtn').textContent+' ↗</a>';
+   return;
+  }
   if(!f){msg.textContent=t('尚未配對模型 · 請見下方投稿說明');return}
   const url=f.model;
   const src=localIds.has(current.id)&&url===base+'models/opt/regular/'+current.id+'.glb'
@@ -157,7 +181,12 @@ async function start(){
    inspect(scene,src);measure();view(-32);msg.hidden=true;
    stage.classList.add('scanning');orbit.disabled=false;
    readyAt=performance.now()+1150;schedule();
-  }catch(e){if(token===serial){msg.textContent=t('載入失敗，請重新點選或查看 GLB 來源');console.error(e)}}
+  }catch(e){if(token===serial){msg.textContent=t('載入失敗，請重新點選或查看 GLB 來源');if(phone.matches){
+    const retry=document.createElement('button');
+    retry.textContent=['重試','重试','Retry','再試行','다시 시도'][lang];
+    retry.onclick=()=>show(f);msg.append(retry);
+   }
+   console.error(e)}}
  }
  function matches(f){
   if(filter==='starter')return f.formName==='regular';
@@ -201,7 +230,7 @@ async function start(){
  });
  $('track').setAttribute('d',stops.map(({x,y},i)=>i?' C '+(x-76)+' '+stops[i-1].y+' '+(x-76)+' '+y+' '+x+' '+y:'M '+x+' '+y).join(''));
  function changeGen(n,p){
-  gen=n;$('query').value='';$('kind').value='';
+  listScroll=0;gen=n;$('query').value='';$('kind').value='';
   $('memory').textContent=memory(n-1);
   for(const [i,{b}] of stops.entries()){
    const name=regions[i];
@@ -220,8 +249,9 @@ async function start(){
  function list(){
   filter=$('kind').value;
   const q=$('query').value.trim().toLowerCase().replace(/^#?0+(?=\d)/,'');
-  const found=records.filter(p=>p.gen===gen&&(filter==='starter'?starters.has(p.id):!filter||p.valid.some(matches))&&
+  const found=records.filter(p=>(p.gen===gen||(phone.matches&&q))&&(filter==='starter'?starters.has(p.id):!filter||p.valid.some(matches))&&
     (!q||p.aliases.some(x=>x.includes(q))||String(p.id).startsWith(q)));
+  if(phone.matches)$('region').textContent=q?$('dexTab').textContent:regions[gen-1];
   $('total').textContent=found.length+[' 隻',' 只','',' 匹',' 마리'][lang];
   $('results').replaceChildren(...found.map(p=>{
    const b=document.createElement('button');b.id='entry'+p.id;b.className='card';
@@ -230,13 +260,27 @@ async function start(){
    img.src=thumb(p.id);
    const no=document.createElement('small');no.textContent='#'+String(p.id).padStart(3,'0');
    b.append(no,img,p.local);if(p.valid.length)b.append(document.createElement('i'));
-   b.onclick=()=>select(p);if(p.id===current?.id){active=b;b.setAttribute('aria-pressed',true)}return b;
+   b.onclick=()=>{
+    if(phone.matches){
+     const q=$('query').value,kind=$('kind').value;
+     panel('preview');
+     if(p.gen!==gen){
+      changeGen(p.gen,p);
+      $('query').value=q;$('kind').value=kind;list();
+     }else select(p);
+    }else select(p);
+   };if(p.id===current?.id){active=b;b.setAttribute('aria-pressed',true)}return b;
   }));
   if(!found.length)$('results').append(t('尚無符合項目'));
   $('results').scrollTop=0;
   return found;
  }
- $('full').onclick=()=>document.fullscreenElement?document.exitFullscreen():$('viewer').requestFullscreen();
+ $('full').onclick=()=>{
+  if(document.fullscreenElement)return document.exitFullscreen();
+  const viewer=$('viewer');
+  if(document.fullscreenEnabled)return viewer.requestFullscreen();
+  viewer.classList.toggle('expanded');
+ };
  records=species.map(p=>({...p,valid:[]}));
  const byId=new Map(records.map(p=>[p.id,p]));
  function merge(data){
@@ -272,7 +316,7 @@ async function start(){
   });
   $('meshes').textContent=count;
   $('tri').textContent=Math.round(triangles).toLocaleString();
-  $('download').textContent=t('下載 GLB 原檔');modelUrl=url;$('download').disabled=false;settings();
+  $('getModel').textContent=$('download').textContent=t('下載 GLB 原檔');modelUrl=url;$('getModel').disabled=$('download').disabled=false;settings();
  }
  function settings(){
   const wire=pro&&$('wire').getAttribute('aria-pressed')==='true';
@@ -312,7 +356,7 @@ async function start(){
    const res=await fetch(url);if(!res.ok)throw Error();
    const a=document.createElement('a');a.href=URL.createObjectURL(await res.blob());a.download=name;
    a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000);
-  }catch{$('download').textContent=t('下載失敗，點此重試')}
+  }catch{$('getModel').textContent=$('download').textContent=t('下載失敗，點此重試')}
  };
  // Each species has at most one parent. Keep sibling branches on separate paths.
  const children=new Map();
@@ -336,7 +380,7 @@ async function start(){
     img.alt='';img.onerror=()=>img.hidden=true;
     img.src=thumb(n);
     b.setAttribute('aria-pressed',n===p.id);
-    b.append(img,entry.local);b.onclick=()=>changeGen(entry.gen,entry);
+    b.append(img,entry.local);b.onclick=()=>{changeGen(entry.gen,entry);if(phone.matches)window.scrollTo(0,0)};
     if(row.childElementCount)row.append('→');
     row.append(b);
    }
@@ -358,6 +402,14 @@ async function start(){
    if(lang&&i===1){const a=document.createElement('a');a.href='./contribute.md';a.textContent=' '+t('閱讀投稿規格 ↗');node.append(a)}
   });
   renderResources(t,lang);
+  const labels=[
+   ['圖鑑','預覽','檢查','搜尋','選單'],['图鉴','预览','检查','搜索','菜单'],
+   ['Dex','Preview','Inspect','Search','Menu'],['図鑑','プレビュー','検査','検索','メニュー'],['도감','미리보기','검사','검색','메뉴']
+  ][lang];
+  ['browse','preview','inspect','find','menu'].forEach((id,i)=>{
+   $(id).querySelector('span').textContent=labels[i];
+   $(id).setAttribute('aria-label',labels[i]);
+  });
   $('locale').value=codes[lang];
   for(const p of records){
    [p.local,p.note]=translations[codes[lang]][p.id];
@@ -376,6 +428,7 @@ async function start(){
   changeGen(current.gen,current);
  };
  function route(){
+  menu(false);
   const library=['#resources','#contribute'].includes(location.hash);
   document.body.classList.toggle('showLibrary',library);
   $('resources').hidden=!library;
@@ -412,8 +465,25 @@ async function start(){
  document.addEventListener('click',e=>{if(!global.parentElement.contains(e.target))matchesBox.hidden=true});
  const initial=byId.get(Number(new URLSearchParams(location.search).get('id')))||byId.get(6);
  changeGen(initial.gen,initial);
- $('query').oninput=()=>{list()};
- $('kind').oninput=()=>{const found=list();if(found.length)select(found[0])};
+ $('query').oninput=()=>{listScroll=0;list()};
+ $('getModel').onclick=()=>$('download').click();
+ $('menu').onclick=()=>menu(!body.classList.contains('menuOpen'));
+ $('dexTab').onclick=()=>{if(phone.matches)panel('browse')};
+ $('find').onclick=()=>{
+  panel('browse');listScroll=0;window.scrollTo(0,0);
+  $('query').focus({preventScroll:true});
+ };
+ for(const b of $('dock').children)b.onclick=()=>panel(b.id);
+ $('preview').setAttribute('aria-pressed',true);
+ phone.onchange=()=>{
+  menu(false);body.classList.remove('browsing');
+  $('preview').setAttribute('aria-pressed',!pro);
+  $('inspect').setAttribute('aria-pressed',pro);
+  $('browse').setAttribute('aria-pressed',false);
+  list();schedule();
+ };
+ document.addEventListener('click',e=>{if(!e.target.closest('header'))menu(false)});
+ $('kind').oninput=()=>{const found=list();listScroll=0;if(!phone.matches&&found.length)select(found[0])};
  fetch('https://pokemon-3d-api.onrender.com/v1/pokemon',{signal:AbortSignal.timeout(8000)})
  .then(r=>r.json()).then(d=>{
   const scroll=$('results').scrollTop;merge(d.pokemon||d);list();$('results').scrollTop=scroll;
