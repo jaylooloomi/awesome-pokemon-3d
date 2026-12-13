@@ -64,6 +64,8 @@ def build():
                 result[path] = None
             elif suffix:
                 result[path] = stats[lookup[species, suffix]]
+            elif group not in ("regular", "shiny", "gmax"):
+                result[path] = stats[str(species)]
     assert max(max(v[0]) for v in result.values() if v) <= 255
     assert result['models/opt/x/6.glb'][0] == [78, 130, 111, 130, 85, 100]
     assert result['models/opt/hisuian/157.glb'][0] == [73, 84, 78, 119, 85, 95]
