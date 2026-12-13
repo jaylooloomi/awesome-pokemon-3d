@@ -1,26 +1,14 @@
-<h1 align="center">Awesome Pokémon 3D</h1>
+# Awesome Pokémon 3D
 
-<p align="center">
-  <b>Find a Pokémon. Inspect the mesh. Get the GLB.</b><br>
-  A searchable 3D asset library for web projects, modeling references and 3D print preparation.
-</p>
+**A Pokémon 3D Pokédex you can open in your browser.** Find your favorite Pokémon, rotate its 3D model, compare stats along its evolution line, and download the GLB when available. No installation required.
 
-<p align="center">
-  <a href="web/data/species.json"><img src="https://img.shields.io/badge/species-1%2C025-ffda56" alt="1,025 species"></a>
-  <a href="web/data/availability.json"><img src="https://img.shields.io/badge/GLB_paths-1%2C322-49cfc2" alt="1,322 indexed GLB paths"></a>
-  <a href="web/models/"><img src="https://img.shields.io/badge/bundled_GLBs-35-blue" alt="35 bundled GLBs"></a>
-</p>
+**[Open the 3D Pokédex →](https://jaylooloomi.github.io/awesome-pokemon-3d/)** · [Try Cyndaquil in 3D](https://jaylooloomi.github.io/awesome-pokemon-3d/?id=155) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md)
 
-<p align="center">
-  🌐 <b>English</b> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a>
-</p>
+- **Find and explore:** Search by name or National Pokédex number, switch available forms, and follow evolution lines.
+- **Inspect and compare:** Rotate or zoom the model, compare base stats, and use desktop Studio for wireframe and mesh counts.
+- **Get a GLB:** Download a matched model or resolve a form through the [JSON model index](web/data/dex.json). Check the [source and reuse terms](#credits-and-licensing) first.
 
-<p align="center">
-  <a href="https://jaylooloomi.github.io/awesome-pokemon-3d/"><b>Open the 3D Pokédex</b></a> ·
-  <a href="https://jaylooloomi.github.io/awesome-pokemon-3d/#resources">Browse resources</a> ·
-  <a href="web/data/dex.json">Model index</a> ·
-  <a href="web/contribute.md">Contribute</a>
-</p>
+**Coverage:** 1,025 species listed · 1,322 indexed GLB paths (including alternate forms) · 35 GLBs bundled. Not every species has a model, and GLBs are not print-ready STL/3MF files.
 
 <p align="center"><a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=155"><img src="docs/images/explore-en.jpg" width="900" alt="Cyndaquil in the Johto Pokédex with its evolution line"></a><br><sub>Select the image to explore Cyndaquil in 3D.</sub></p>
 
