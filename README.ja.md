@@ -1,14 +1,25 @@
 # Awesome Pokémon 3D
 
+<p align="center">
+  <img src="docs/images/badges/javascript.svg" alt="JavaScript" height="20">
+  <img src="docs/images/badges/three.svg" alt="Three.js" height="20">
+  <img src="docs/images/badges/webgl.svg" alt="WebGL 2" height="20">
+  <img src="docs/images/badges/glb.svg" alt="GLB" height="20">
+  <img src="docs/images/badges/draco.svg" alt="Draco" height="20">
+  <img src="docs/images/badges/pokeapi.svg" alt="PokéAPI" height="20">
+</p>
+
+<p align="center">
+  <a href="README.zh-TW.md"><img src="docs/images/badges/zh-TW.svg" alt="繁體中文" height="20"></a>
+  <a href="README.zh-CN.md"><img src="docs/images/badges/zh-CN.svg" alt="简体中文" height="20"></a>
+  <a href="README.md"><img src="docs/images/badges/en.svg" alt="English" height="20"></a>
+  <a href="README.ja.md"><img src="docs/images/badges/ja.svg" alt="日本語" height="20"></a>
+  <a href="README.ko.md"><img src="docs/images/badges/ko.svg" alt="한국어" height="20"></a>
+</p>
+
 **ブラウザーで使えるポケモン 3D 図鑑。** 好きなポケモンを探し、モデルを回して観察し、進化前後の種族値を比較できます。対応モデルの GLB もダウンロード可能。インストールは不要です。
 
 **[3D 図鑑を開く →](https://jaylooloomi.github.io/awesome-pokemon-3d/)** · [ヒノアラシを 3D で見る](https://jaylooloomi.github.io/awesome-pokemon-3d/?id=155)
-
-<p align="center">
-  <a href="README.md"><img src="docs/images/languages/en.svg" alt="English" width="94" height="22"></a>
-  <a href="README.zh-TW.md"><img src="docs/images/languages/zh-TW.svg" alt="繁體中文" width="94" height="22"></a>
-  <img src="docs/images/languages/ja-active.svg" alt="日本語" width="94" height="22">
-</p>
 
 - **探す：** 名前や全国図鑑番号で検索し、利用できるフォルムや進化の流れを確認。
 - **観察・比較する：** モデルの回転・拡大や種族値の比較。デスクトップの Studio ではワイヤーフレームやメッシュの統計も確認できます。

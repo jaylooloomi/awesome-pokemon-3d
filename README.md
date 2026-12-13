@@ -1,14 +1,25 @@
 # Awesome Pokémon 3D
 
+<p align="center">
+  <img src="docs/images/badges/javascript.svg" alt="JavaScript" height="20">
+  <img src="docs/images/badges/three.svg" alt="Three.js" height="20">
+  <img src="docs/images/badges/webgl.svg" alt="WebGL 2" height="20">
+  <img src="docs/images/badges/glb.svg" alt="GLB" height="20">
+  <img src="docs/images/badges/draco.svg" alt="Draco" height="20">
+  <img src="docs/images/badges/pokeapi.svg" alt="PokéAPI" height="20">
+</p>
+
+<p align="center">
+  <a href="README.zh-TW.md"><img src="docs/images/badges/zh-TW.svg" alt="繁體中文" height="20"></a>
+  <a href="README.zh-CN.md"><img src="docs/images/badges/zh-CN.svg" alt="简体中文" height="20"></a>
+  <a href="README.md"><img src="docs/images/badges/en.svg" alt="English" height="20"></a>
+  <a href="README.ja.md"><img src="docs/images/badges/ja.svg" alt="日本語" height="20"></a>
+  <a href="README.ko.md"><img src="docs/images/badges/ko.svg" alt="한국어" height="20"></a>
+</p>
+
 **A Pokémon 3D Pokédex you can open in your browser.** Find your favorite Pokémon, rotate its 3D model, compare stats along its evolution line, and download the GLB when available. No installation required.
 
 **[Open the 3D Pokédex →](https://jaylooloomi.github.io/awesome-pokemon-3d/)** · [Try Cyndaquil in 3D](https://jaylooloomi.github.io/awesome-pokemon-3d/?id=155)
-
-<p align="center">
-  <img src="docs/images/languages/en-active.svg" alt="English" width="94" height="22">
-  <a href="README.zh-TW.md"><img src="docs/images/languages/zh-TW.svg" alt="繁體中文" width="94" height="22"></a>
-  <a href="README.ja.md"><img src="docs/images/languages/ja.svg" alt="日本語" width="94" height="22"></a>
-</p>
 
 - **Find and explore:** Search by name or National Pokédex number, switch available forms, and follow evolution lines.
 - **Inspect and compare:** Rotate or zoom the model, compare base stats, and use desktop Studio for wireframe and mesh counts.

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="87" height="20" role="img" aria-label="WebGL 2">
+  <linearGradient id="shine" x2="0" y2="100%"><stop stop-color="#fff" stop-opacity=".14"/><stop offset="1" stop-opacity=".1"/></linearGradient>
+  <rect width="87" height="20" rx="3" fill="#962649"/>
+  <path d="M3 0H24V20H3Q0 20 0 17V3Q0 0 3 0" fill="#424850"/>
+  <rect width="87" height="20" rx="3" fill="url(#shine)"/>
+  <g fill="none" stroke="white" stroke-linejoin="round"><path d="M12 2L19 6V14L12 18 5 14V6Z M5 6L12 10 19 6M12 10V18"/></g>
+  <text x="55.5" y="14" fill="white" font-family="Verdana,Arial,sans-serif" text-anchor="middle" font-size="11" font-weight="bold">WebGL 2</text>
+</svg>

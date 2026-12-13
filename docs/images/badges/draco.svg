@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="20" role="img" aria-label="Draco">
+  <linearGradient id="shine" x2="0" y2="100%"><stop stop-color="#fff" stop-opacity=".14"/><stop offset="1" stop-opacity=".1"/></linearGradient>
+  <rect width="72" height="20" rx="3" fill="#1863a3"/>
+  <path d="M3 0H24V20H3Q0 20 0 17V3Q0 0 3 0" fill="#424850"/>
+  <rect width="72" height="20" rx="3" fill="url(#shine)"/>
+  <g fill="none" stroke="white" stroke-linejoin="round"><rect x="4" y="3" width="16" height="14" rx="2"/><path d="M4 6H20M10 9L7 11.5 10 14M14 9L17 11.5 14 14"/></g>
+  <text x="48.0" y="14" fill="white" font-family="Verdana,Arial,sans-serif" text-anchor="middle" font-size="11" font-weight="bold">Draco</text>
+</svg>

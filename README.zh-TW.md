@@ -1,14 +1,25 @@
 # Awesome Pokémon 3D
 
+<p align="center">
+  <img src="docs/images/badges/javascript.svg" alt="JavaScript" height="20">
+  <img src="docs/images/badges/three.svg" alt="Three.js" height="20">
+  <img src="docs/images/badges/webgl.svg" alt="WebGL 2" height="20">
+  <img src="docs/images/badges/glb.svg" alt="GLB" height="20">
+  <img src="docs/images/badges/draco.svg" alt="Draco" height="20">
+  <img src="docs/images/badges/pokeapi.svg" alt="PokéAPI" height="20">
+</p>
+
+<p align="center">
+  <a href="README.zh-TW.md"><img src="docs/images/badges/zh-TW.svg" alt="繁體中文" height="20"></a>
+  <a href="README.zh-CN.md"><img src="docs/images/badges/zh-CN.svg" alt="简体中文" height="20"></a>
+  <a href="README.md"><img src="docs/images/badges/en.svg" alt="English" height="20"></a>
+  <a href="README.ja.md"><img src="docs/images/badges/ja.svg" alt="日本語" height="20"></a>
+  <a href="README.ko.md"><img src="docs/images/badges/ko.svg" alt="한국어" height="20"></a>
+</p>
+
 **在瀏覽器打開 3D 寶可夢圖鑑。** 找到你喜歡的寶可夢，轉一圈看細節、比較進化前後的能力值。有模型的話，還能下載 GLB。不用安裝。
 
 **[打開 3D 圖鑑 →](https://jaylooloomi.github.io/awesome-pokemon-3d/)** · [試看火球鼠](https://jaylooloomi.github.io/awesome-pokemon-3d/?id=155)
-
-<p align="center">
-  <a href="README.md"><img src="docs/images/languages/en.svg" alt="English" width="94" height="22"></a>
-  <img src="docs/images/languages/zh-TW-active.svg" alt="繁體中文" width="94" height="22">
-  <a href="README.ja.md"><img src="docs/images/languages/ja.svg" alt="日本語" width="94" height="22"></a>
-</p>
 
 - **找寶可夢：** 用名稱或全國圖鑑編號搜尋，切換可用型態、查看進化路線。
 - **看模型、比能力值：** 旋轉、縮放；桌面專業模式還能看線框與網格統計。
