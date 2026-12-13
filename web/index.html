@@ -1,0 +1,45 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pokémon 3D CAD</title>
+<link rel="stylesheet" href="src/styles.css?v=2">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+<header><a href="./" class="brand"><i></i>Pokémon <em>3D CAD</em></a>
+<nav class="tabs"><a id="dexTab" href="#dex" aria-current="page">全國圖鑑</a><a href="#resources" id="libraryBtn">資源庫</a></nav>
+<div class="global"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="allSearch" type="search" placeholder="搜尋全國圖鑑" aria-label="搜尋全國圖鑑" autocomplete="off"><div id="matches" hidden></div></div>
+<div class="languages dropdown"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg><select id="locale" aria-label="Language"><option value="zh-TW">繁體中文</option><option value="zh-CN">简体中文</option><option value="en-US">English</option><option value="ja-JP">日本語</option><option value="ko-KR">한국어</option></select></div>
+<div class="switch"><button id="explore" aria-pressed="true">探索模式</button><button id="studio" aria-pressed="false">專業模式</button></div><a id="repository" aria-label="GitHub" target="_blank" rel="noopener noreferrer" href="https://github.com/jaylooloomi/awesome-pokemon-3d"><img src="./assets/github.svg" alt="" width="24" height="24"></a></header>
+<div id="atlas"><div class="map"><div id="route"><svg viewBox="0 0 1600 300" preserveAspectRatio="none"><path id="track" fill="none" stroke="white" stroke-width="4" stroke-dasharray="7 11" stroke-linecap="round"/></svg></div></div><div id="memory"></div></div>
+<main><aside>
+<div class="heading"><h2 id="region"></h2><b id="badge"></b><span id="total"></span></div>
+<div class="search"><input id="query" type="search" placeholder="搜尋寶可夢或編號" aria-label="搜尋寶可夢"><div class="dropdown"><select id="kind" aria-label="型態"><option value="">全部型態</option><option value="starter">御三家</option><option value="regular">一般</option><option value="shiny">色違</option><option value="mega">Mega</option><option value="gmax">超極巨化</option><option value="region">地區型態</option></select></div></div>
+<div id="results" tabindex="0"></div>
+<div class="paging"><span>🟢 已配對 3D 模型</span></div>
+</aside>
+<section id="viewer">
+<div class="plate"></div>
+<div id="stage"><div class="scan" aria-hidden="true"></div><span id="msg" role="status">載入模型中…</span></div>
+<div class="info"><strong id="number"></strong><h1 id="title"></h1><div id="english"></div><div id="types"></div></div>
+<div class="versions"><div class="dropdown"><select id="forms" aria-label="選擇型態"></select></div><button id="orbit">自動環繞</button></div>
+<button id="bio" type="button"><span id="bioTitle"></span><span id="words" aria-hidden="true"></span><small id="skip">顯示全文</small></button>
+<label class="hint">360° <input type="range" min="-180" max="180" value="-32" aria-label="水平旋轉"><small>拖曳旋轉 · 滾輪縮放</small></label>
+<div class="controls"><button data-angle="0">正面</button><button data-angle="90">側面</button><button data-angle="180">背面</button><button data-angle="-32">重設</button><div id="credit"></div><button id="full" aria-label="全螢幕">⛶</button></div>
+<section id="inspector" aria-label="模型檢視器">
+<strong>INSPECTOR</strong><h2>模型檢視器</h2>
+<div class="dims"><span>圖鑑身高<b id="height"></b></span><span>圖鑑體重<b id="weight"></b></span></div>
+<div class="dims"><span>網格<b id="meshes">—</b></span><span>三角面<b id="tri">—</b></span></div>
+<div class="switch"><button id="solid" aria-pressed="true">實體</button><button id="wire" aria-pressed="false">線框</button></div>
+<label>環境光 <output id="brightness">100%</output><input id="light" type="range" min="0" max="200" value="100"></label>
+<label>材質疊色<input type="color" value="#ffffff" id="tint"></label>
+<label>顯示座標軸<input type="checkbox" id="axes" checked></label>
+<label>顯示網格<input type="checkbox" id="grid" checked></label>
+<button id="defaults">重設檢視設定</button><button id="download" disabled>下載 GLB 原檔</button>
+</section>
+</section>
+<section class="family"><h2>進化路線</h2><div id="evolution"></div></section>
+</main>
+<dialog id="future">第十世代預告 · 等待全國編號公布<form method="dialog"><button>關閉</button></form></dialog>
+<section class="resources" id="resources" hidden><footer>圖鑑介紹、進化關係與基本資料取自或整理自 <a href="https://github.com/PokeAPI/pokeapi">PokéAPI</a>，以物種為單位，未區分地區型態與進化條件。縮圖來自 <a href="https://github.com/PokeAPI/sprites">PokéAPI</a>。模型由各來源提供。</footer>
+<h2 id="contribute">Pokémon 3D CAD</h2><p>先核對現有素材，再用自己的工具或 agent 製作。每件作品需附可編輯原始檔、GLB 預覽、作者與授權，透過 PR 提交。<a href="./contribute.md">閱讀投稿規格 ↗</a></p>
+<div id="filters"></div><div id="list"></div>
+<footer>非官方整理。程式授權與角色素材使用權各自獨立，使用前請查看各來源說明。</footer>
+</section><script type="module" src="src/app.js"></script></html>
+
