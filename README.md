@@ -1,5 +1,7 @@
 # Awesome Pokémon 3D
 
+[開啟 3D 寶可夢圖鑑](https://jaylooloomi.github.io/awesome-pokemon-3d/)
+
 互動式全國圖鑑與 Three.js 模型檢視器。支援跨世代搜尋、五語介紹、進化路線、探索模式及線框檢視。
 
 ## 本機預覽
@@ -25,3 +27,4 @@ python -m http.server 8793 --bind 127.0.0.1 --directory web
 圖鑑資料及圖片來自 [PokéAPI](https://github.com/PokeAPI/pokeapi) 與 [sprites](https://github.com/PokeAPI/sprites)。模型與網址資料來自 [Pokémon 3D API assets](https://github.com/Pokemon-3D-api/assets) 及 [api-server](https://github.com/Pokemon-3D-api/api-server)。部分說明經補寫。Three.js、Draco、Octicons 與模型庫的授權文件分別保存在 vendor 和 models 目錄。
 
 本專案為非官方作品。角色、商標與素材權利歸原權利人所有，公開散布前請確認各項授權。
+
