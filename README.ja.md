@@ -17,6 +17,8 @@
   <a href="README.ko.md"><img src="docs/images/badges/ko.svg" alt="한국어" height="20"></a>
 </p>
 
+<p align="center"><a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=6"><img src="docs/images/posters/kanto-ja.jpg" width="900" alt="リザードン · 360° プレビュー ✦ 全世代を検索"></a></p>
+
 **ブラウザーで使えるポケモン 3D 図鑑。** 好きなポケモンを探し、モデルを回して観察し、進化前後の種族値を比較できます。対応モデルの GLB もダウンロード可能。インストールは不要です。
 
 **[3D 図鑑を開く →](https://jaylooloomi.github.io/awesome-pokemon-3d/)** · [ヒノアラシを 3D で見る](https://jaylooloomi.github.io/awesome-pokemon-3d/?id=155)
@@ -54,6 +56,8 @@
 
 ## 種族値を比較する
 
+<p align="center"><a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=155"><img src="docs/images/posters/johto-ja.jpg" width="900" alt="ヒノアラシ · 進化の流れ ✦ 6つの種族値を比較"></a></p>
+
 進化の流れから別のポケモンを選びます。実線は現在の姿、破線は直前に選んだポケモンを示します。6 軸の目盛りはすべて 0〜255 で、各数値の横に差が表示されます。[PokéAPI データ](web/data/stats.json) · [更新スクリプト](tools/build_stats.py)
 
 ## 3D プリントの準備
@@ -65,6 +69,8 @@
 3. スライサーで各層とサポート材を確認します。データの共有や造形物の販売前に、配布元の利用条件を確認してください。
 
 ## 素材の一覧
+
+<p align="center"><a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=252"><img src="docs/images/posters/hoenn-ja.jpg" width="900" alt="キモリ · ワイヤーフレーム表示 ✦ GLB ダウンロード"></a></p>
 
 全国図鑑番号から、名前、サムネイル、進化、姿ごとのモデルをたどれます。第 1〜9 世代の **1,025 種**を収録し、姿違いを含めて **1,322 件の GLB パス**を参照しています。リポジトリには **35 件の GLB** が同梱され、その他の対応モデルは必要に応じてオンラインで読み込みます。
 

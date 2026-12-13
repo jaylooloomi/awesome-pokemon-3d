@@ -17,6 +17,8 @@
   <a href="README.ko.md"><img src="docs/images/badges/ko.svg" alt="한국어" height="20"></a>
 </p>
 
+<p align="center"><a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=6"><img src="docs/images/posters/kanto-en.jpg" width="900" alt="Charizard · 360° previews ✦ Search all generations"></a></p>
+
 **A Pokémon 3D Pokédex you can open in your browser.** Find your favorite Pokémon, rotate its 3D model, compare stats along its evolution line, and download the GLB when available. No installation required.
 
 **[Open the 3D Pokédex →](https://jaylooloomi.github.io/awesome-pokemon-3d/)** · [Try Cyndaquil in 3D](https://jaylooloomi.github.io/awesome-pokemon-3d/?id=155)
@@ -54,6 +56,8 @@ Open a preview, choose an available form and rotate or zoom. On desktop, open **
 
 ## Compare base stats
 
+<p align="center"><a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=155"><img src="docs/images/posters/johto-en.jpg" width="900" alt="Cyndaquil · Follow evolutions ✦ Compare base stats"></a></p>
+
 Choose another stage in the evolution line. The solid polygon shows the selected form and the dashed outline shows your previous selection. Each axis runs from 0 to 255. Numbers beside the stats show the change. [PokéAPI data](web/data/stats.json) · [Refresh script](tools/build_stats.py)
 
 ## Preparing a 3D print
@@ -65,6 +69,8 @@ Choose another stage in the evolution line. The solid polygon shows the selected
 3. Preview the layers and supports in your slicer. Check the source terms before sharing files or selling prints.
 
 ## Asset index
+
+<p align="center"><a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=252"><img src="docs/images/posters/hoenn-en.jpg" width="900" alt="Treecko · Inspect wireframes ✦ Download GLBs"></a></p>
 
 The National Dex number connects names, thumbnails, evolution data and available forms. The snapshot covers **1,025 species** across generations I–IX. **1,322 upstream GLB paths** include multiple forms of the same species. Only **35 GLBs** ship in this repository. Other matched models load on demand.
 

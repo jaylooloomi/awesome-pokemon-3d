@@ -17,6 +17,8 @@
   <a href="README.ko.md"><img src="docs/images/badges/ko.svg" alt="한국어" height="20"></a>
 </p>
 
+<p align="center"><a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=6"><img src="docs/images/posters/kanto-zh-TW.jpg" width="900" alt="噴火龍 · 360° 模型預覽 ✦ 跨世代搜尋"></a></p>
+
 **在瀏覽器打開 3D 寶可夢圖鑑。** 找到你喜歡的寶可夢，轉一圈看細節、比較進化前後的能力值。有模型的話，還能下載 GLB。不用安裝。
 
 **[打開 3D 圖鑑 →](https://jaylooloomi.github.io/awesome-pokemon-3d/)** · [試看火球鼠](https://jaylooloomi.github.io/awesome-pokemon-3d/?id=155)
@@ -54,6 +56,8 @@
 
 ## 比較種族值
 
+<p align="center"><a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=155"><img src="docs/images/posters/johto-zh-TW.jpg" width="900" alt="火球鼠 · 進化路線 ✦ 六維種族值比較"></a></p>
+
 點選進化路線中的另一隻寶可夢。實線是目前型態，虛線是上一次選取的對象。六軸統一使用 0 到 255 的刻度，能力旁的正負數代表差值。[PokéAPI 數據](web/data/stats.json) · [更新腳本](tools/build_stats.py)
 
 ## 如何準備 3D 列印
@@ -65,6 +69,8 @@
 3. 在切片軟體逐層預覽，確認支撐與接地面。分享檔案或販售成品前請確認來源授權。
 
 ## 素材索引
+
+<p align="center"><a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=252"><img src="docs/images/posters/hoenn-zh-TW.jpg" width="900" alt="木守宮 · 線框檢視 ✦ GLB 模型下載"></a></p>
 
 全國圖鑑編號串起名稱、縮圖、進化資料和各種型態。目前收錄第 1 至 9 世代共 **1,025 個物種**，**1,322 個上游 GLB 路徑**包含同一物種的不同型態。倉庫內附 **35 個 GLB**，其餘已配對模型按需連線載入。
 
