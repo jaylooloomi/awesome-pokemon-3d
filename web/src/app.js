@@ -125,6 +125,7 @@ async function start(){
   camera.setViewOffset(w,h,(left+right)/2+(reading?w*.047:0),h/2-floor-bottom,w,h);
   controls.update(0);draw();
  }
+ function defaultAngle(){return current?.id===155 ? 90 : -32}
  function view(a){
   const r=T.MathUtils.degToRad(a);
   camera.position.set(Math.sin(r),.1,Math.cos(r)).setLength(distance);
@@ -138,9 +139,9 @@ async function start(){
   controls.minDistance=.75;controls.maxDistance=distance*2;
   camera.position.setLength(distance);camera.setViewOffset(w,h,0,-h*.055,w,h);controls.update(0);draw();
  }
- resize();view(-32);new ResizeObserver(()=>{resize();frame()}).observe(stage);
+ resize();view(defaultAngle());new ResizeObserver(()=>{resize();frame()}).observe(stage);
  slider.oninput=()=>{readyAt=performance.now()+600;view(+slider.value)};
- for(const b of document.querySelectorAll('[data-angle]'))b.onclick=()=>{readyAt=performance.now()+600;view(+b.dataset.angle)};
+ for(const b of document.querySelectorAll('[data-angle]'))b.onclick=()=>{readyAt=performance.now()+600;view(b.dataset.angle==='reset'?defaultAngle():+b.dataset.angle)};
  function dispose(o){
   o?.traverse(m=>{if(!m.isMesh)return;m.geometry.dispose();for(const mat of [].concat(m.material)){
     for(const v of Object.values(mat))if(v?.isTexture)v.dispose();mat.dispose();
@@ -197,7 +198,7 @@ async function start(){
    const factor=1.36/Math.max(...box.getSize(new T.Vector3()).toArray());
    root=new T.Group();root.add(scene);root.scale.setScalar(factor);
    root.position.copy(box.getCenter(new T.Vector3())).multiplyScalar(-factor);world.add(root);
-   inspect(scene,src);measure();view(current.id===155 ? 90 : -32);msg.hidden=true;
+   inspect(scene,src);measure();view(defaultAngle());msg.hidden=true;
    stage.classList.add('scanning');orbit.disabled=false;
    readyAt=performance.now()+1150;schedule();
   }catch(e){if(token===serial){msg.textContent=t('載入失敗，請重新點選或查看 GLB 來源');if(phone.matches){
