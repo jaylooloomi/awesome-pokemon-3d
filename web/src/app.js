@@ -494,7 +494,7 @@ async function start(){
   if(e.key==='Escape')matchesBox.hidden=true;
  };
  document.addEventListener('click',e=>{if(!global.parentElement.contains(e.target))matchesBox.hidden=true});
- const initial=byId.get(Number(new URLSearchParams(location.search).get('id')))||byId.get(6);
+ const initial=byId.get(Number(new URLSearchParams(location.search).get('id')))||byId.get(155);
  changeGen(initial.gen,initial);
  $('query').oninput=()=>{listScroll=0;list()};
  $('getModel').onclick=()=>$('download').click();
