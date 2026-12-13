@@ -1,4 +1,4 @@
-# Awesome Pokémon 3D
+<h1 align="center">Awesome Pokémon 3D</h1>
 
 <p align="center">
   <img src="docs/images/badges/javascript.svg" alt="JavaScript" height="20">
