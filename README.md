@@ -117,3 +117,9 @@ Unofficial fan project. Pokémon characters, trademarks and assets belong to the
   <a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=155"><img src="docs/images/posters/johto-zh-TW.jpg" width="32%" alt="Cyndaquil · Follow evolutions ✦ Compare base stats"></a>
   <a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=252"><img src="docs/images/posters/hoenn-zh-TW.jpg" width="32%" alt="Treecko · Inspect wireframes ✦ Download GLBs"></a>
 </p>
+
+<p align="center">
+  <a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=6"><img src="docs/images/posters/kanto-en.jpg" width="32%" alt="Charizard · 360° previews ✦ Search all generations"></a>
+  <a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=155"><img src="docs/images/posters/johto-en.jpg" width="32%" alt="Cyndaquil · Follow evolutions ✦ Compare base stats"></a>
+  <a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=252"><img src="docs/images/posters/hoenn-en.jpg" width="32%" alt="Treecko · Inspect wireframes ✦ Download GLBs"></a>
+</p>

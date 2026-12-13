@@ -117,3 +117,9 @@ python -m http.server 8793 --bind 127.0.0.1 --directory web
   <a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=155"><img src="docs/images/posters/johto-zh-TW.jpg" width="32%" alt="火球鼠 · 進化路線 ✦ 六維種族值比較"></a>
   <a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=252"><img src="docs/images/posters/hoenn-zh-TW.jpg" width="32%" alt="木守宮 · 線框檢視 ✦ GLB 模型下載"></a>
 </p>
+
+<p align="center">
+  <a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=6"><img src="docs/images/posters/kanto-original-zh-TW.jpg" width="32%" alt="噴火龍 · 360° 模型預覽 ✦ 跨世代搜尋"></a>
+  <a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=155"><img src="docs/images/posters/johto-original-zh-TW.jpg" width="32%" alt="火球鼠 · 進化路線 ✦ 六維種族值比較"></a>
+  <a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=252"><img src="docs/images/posters/hoenn-original-zh-TW.jpg" width="32%" alt="木守宮 · 線框檢視 ✦ GLB 模型下載"></a>
+</p>
