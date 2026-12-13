@@ -1,26 +1,14 @@
-<h1 align="center">Awesome Pokémon 3D</h1>
+# Awesome Pokémon 3D
 
-<p align="center">
-  <b>ポケモンを探して、メッシュを確認し、GLB をダウンロード。</b><br>
-  Web 制作、モデリングの資料探し、3D プリントの準備に使えるポケモンの 3D 素材ライブラリです。
-</p>
+**ブラウザーで使えるポケモン 3D 図鑑。** 好きなポケモンを探し、モデルを回して観察し、進化前後の種族値を比較できます。対応モデルの GLB もダウンロード可能。インストールは不要です。
 
-<p align="center">
-  <a href="web/data/species.json"><img src="https://img.shields.io/badge/species-1%2C025-ffda56" alt="1,025 species"></a>
-  <a href="web/data/availability.json"><img src="https://img.shields.io/badge/GLB_paths-1%2C322-49cfc2" alt="1,322 indexed GLB paths"></a>
-  <a href="web/models/"><img src="https://img.shields.io/badge/bundled_GLBs-35-blue" alt="35 bundled GLBs"></a>
-</p>
+**[3D 図鑑を開く →](https://jaylooloomi.github.io/awesome-pokemon-3d/)** · [ヒノアラシを 3D で見る](https://jaylooloomi.github.io/awesome-pokemon-3d/?id=155) · [English](README.md) · [繁體中文](README.zh-TW.md)
 
-<p align="center">
-  🌐 <a href="README.md">English</a> · <a href="README.zh-TW.md">繁體中文</a> · <b>日本語</b>
-</p>
+- **探す：** 名前や全国図鑑番号で検索し、利用できるフォルムや進化の流れを確認。
+- **観察・比較する：** モデルの回転・拡大や種族値の比較。デスクトップの Studio ではワイヤーフレームやメッシュの統計も確認できます。
+- **GLB を取得する：** 対応モデルをダウンロードするか、[JSON モデル索引](web/data/dex.json)を参照。再利用の前に[上流の素材ライセンス](web/models/LICENSE-pokemon-assets.txt)と各素材の条件を確認してください。
 
-<p align="center">
-  <a href="https://jaylooloomi.github.io/awesome-pokemon-3d/"><b>3D 図鑑を開く</b></a> ·
-  <a href="https://jaylooloomi.github.io/awesome-pokemon-3d/#resources">関連資料</a> ·
-  <a href="web/data/dex.json">モデル一覧</a> ·
-  <a href="web/contribute.md">投稿方法</a>
-</p>
+**収録範囲：** 1,025 種の図鑑項目、別フォルムを含む 1,322 件の GLB パス、同梱 GLB は 35 件です。全種にモデルがあるわけではなく、GLB はそのまま印刷できる STL／3MF ではありません。
 
 <p align="center"><a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=155"><img src="docs/images/explore-ja.jpg" width="900" alt="ジョウト図鑑のヒノアラシと進化の流れ"></a><br><sub>画像をクリックすると、ヒノアラシを 3D で見られます。</sub></p>
 
