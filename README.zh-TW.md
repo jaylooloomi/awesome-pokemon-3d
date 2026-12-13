@@ -1,26 +1,14 @@
-<h1 align="center">Awesome Pokémon 3D</h1>
+# Awesome Pokémon 3D
 
-<p align="center">
-  <b>找到想要的寶可夢，轉一圈看細節，再下載 GLB。</b><br>
-  用全國圖鑑搜尋 3D 素材，為網頁開發、建模參考和 3D 列印選模。
-</p>
+**在瀏覽器打開 3D 寶可夢圖鑑。** 找到你喜歡的寶可夢，轉一圈看細節、比較進化前後的能力值。有模型的話，還能下載 GLB。不用安裝。
 
-<p align="center">
-  <a href="web/data/species.json"><img src="https://img.shields.io/badge/species-1%2C025-ffda56" alt="1,025 species"></a>
-  <a href="web/data/availability.json"><img src="https://img.shields.io/badge/GLB_paths-1%2C322-49cfc2" alt="1,322 indexed GLB paths"></a>
-  <a href="web/models/"><img src="https://img.shields.io/badge/bundled_GLBs-35-blue" alt="35 bundled GLBs"></a>
-</p>
+**[打開 3D 圖鑑 →](https://jaylooloomi.github.io/awesome-pokemon-3d/)** · [試看火球鼠](https://jaylooloomi.github.io/awesome-pokemon-3d/?id=155) · [English](README.md) · [日本語](README.ja.md)
 
-<p align="center">
-  🌐 <a href="README.md">English</a> · <b>繁體中文</b> · <a href="README.ja.md">日本語</a>
-</p>
+- **找寶可夢：** 用名稱或全國圖鑑編號搜尋，切換可用型態、查看進化路線。
+- **看模型、比能力值：** 旋轉、縮放；桌面專業模式還能看線框與網格統計。
+- **取得 GLB：** 有配對模型即可下載，也能從 [JSON 模型索引](web/data/dex.json) 查對應檔案。重用前請先看[來源與授權說明](#來源與授權)。
 
-<p align="center">
-  <a href="https://jaylooloomi.github.io/awesome-pokemon-3d/"><b>開啟 3D 圖鑑</b></a> ·
-  <a href="https://jaylooloomi.github.io/awesome-pokemon-3d/#resources">瀏覽資源庫</a> ·
-  <a href="web/data/dex.json">模型索引</a> ·
-  <a href="web/contribute.md">貢獻素材</a>
-</p>
+**收錄範圍：** 1,025 種圖鑑條目、1,322 筆 GLB 路徑（含不同型態），其中 35 個 GLB 隨附於倉庫。不是每種寶可夢都有模型，GLB 也不是可直接列印的 STL／3MF。
 
 <p align="center"><a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=155"><img src="docs/images/explore.jpg" width="900" alt="城都圖鑑中的火球鼠與完整進化路線"></a><br><sub>點圖即可旋轉查看火球鼠。</sub></p>
 
