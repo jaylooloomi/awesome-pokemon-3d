@@ -1,0 +1,101 @@
+<h1 align="center">Awesome Pokémon 3D</h1>
+
+<p align="center">
+  <b>找到想要的寶可夢，轉一圈看細節，再下載 GLB。</b><br>
+  用全國圖鑑搜尋 3D 素材，為網頁開發、建模參考和 3D 列印選模。
+</p>
+
+<p align="center">
+  <a href="web/data/species.json"><img src="https://img.shields.io/badge/species-1%2C025-ffda56" alt="1,025 species"></a>
+  <a href="web/data/availability.json"><img src="https://img.shields.io/badge/GLB_paths-1%2C322-49cfc2" alt="1,322 indexed GLB paths"></a>
+  <a href="web/models/"><img src="https://img.shields.io/badge/bundled_GLBs-35-blue" alt="35 bundled GLBs"></a>
+  <a href="README.md"><img src="https://img.shields.io/badge/English-green" alt="English"></a>
+</p>
+
+<p align="center">
+  <a href="https://jaylooloomi.github.io/awesome-pokemon-3d/"><b>開啟 3D 圖鑑</b></a> ·
+  <a href="https://jaylooloomi.github.io/awesome-pokemon-3d/#resources">瀏覽資源庫</a> ·
+  <a href="web/data/dex.json">模型索引</a> ·
+  <a href="web/contribute.md">貢獻素材</a>
+</p>
+
+<p align="center"><a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=155"><img src="docs/images/explore.jpg" width="900" alt="城都圖鑑中的火球鼠與完整進化路線"></a><br><sub>點圖即可旋轉查看火球鼠。</sub></p>
+
+## 使用情境
+
+| 想做什麼 | 怎麼用 |
+| --- | --- |
+| 快速找到喜歡的寶可夢 | 用名稱或全國編號跨九個世代搜尋。只記得火球鼠，也能沿進化路線找到火岩鼠和火爆獸。 |
+| 挑選 3D 列印素材 | 旋轉查看輪廓、細小零件與接地位置，再下載 GLB 修模和切片。 |
+| 參考造型自己建模 | 切換正面、側面和背面比對比例，再開線框觀察表面如何構成。 |
+| 開發 Three.js 網站 | 先用下方範例測試載入，再從型態索引查出各模型網址。 |
+| 補齊缺少的素材 | 依圖鑑編號提交可編輯原檔、GLB 預覽、重建說明和授權。 |
+
+## 從一隻寶可夢開始
+
+開啟預覽，選擇可用型態，拖曳旋轉或縮放。電腦版切換到「專業模式」可看網格數、三角面數、線框及下載原檔。手機版可直接從預覽下方下載。
+
+| 全國編號 | 互動預覽 | 內附檔案 |
+| --- | --- | --- |
+| #0155 | [火球鼠 Cyndaquil](https://jaylooloomi.github.io/awesome-pokemon-3d/?id=155) | [155.glb](https://jaylooloomi.github.io/awesome-pokemon-3d/models/155.glb) |
+| #0006 | [噴火龍 Charizard](https://jaylooloomi.github.io/awesome-pokemon-3d/?id=6) | [006.glb](https://jaylooloomi.github.io/awesome-pokemon-3d/models/006.glb) |
+| #0025 | [皮卡丘 Pikachu](https://jaylooloomi.github.io/awesome-pokemon-3d/?id=25) | [025.glb](https://jaylooloomi.github.io/awesome-pokemon-3d/models/025.glb) |
+| #0252 | [木守宮 Treecko](https://jaylooloomi.github.io/awesome-pokemon-3d/?id=252) | [252.glb](https://jaylooloomi.github.io/awesome-pokemon-3d/models/252.glb) |
+
+<p align="center"><img src="docs/images/inspect.jpg" width="900" alt="火球鼠線框與網格資料"></p>
+
+## 如何準備 3D 列印
+
+**網站提供 GLB 預覽和下載，尚未提供可直接列印的 STL 或 3MF。** 例如火球鼠背上的火焰，從正面看似連在身上，實際網格可能分離。選模時先從背面和底部檢查接點。
+
+1. 將 GLB 匯入網格編輯器，設定成品尺寸，檢查破洞、分離零件和薄壁。
+2. 修補網格，視需要加底座，再匯出切片軟體支援的 STL 或 3MF。
+3. 在切片軟體逐層預覽，確認支撐與接地面。分享檔案或販售成品前請確認來源授權。
+
+## 素材索引
+
+全國圖鑑編號串起名稱、縮圖、進化資料和各種型態。目前收錄第 1 至 9 世代共 **1,025 個物種**，**1,322 個上游 GLB 路徑**包含同一物種的不同型態。倉庫內附 **35 個 GLB**，其餘已配對模型按需連線載入。
+
+| 資源 | 檔案 |
+| --- | --- |
+| 模型與縮圖 | [GLB](web/models/) · [PNG](web/thumb/) |
+| 型態和上游路徑 | [dex.json](web/data/dex.json) · [availability.json](web/data/availability.json) |
+| 物種、屬性和進化 | [species.json](web/data/species.json) · [types.json](web/data/types.json) · [lineage.json](web/data/lineage.json) |
+| 繁中、簡中、英文、日文、韓文名稱與介紹 | [translations.json](web/data/translations.json) |
+| Three.js 檢視器 | [app.js](web/src/app.js) · [vendor](web/vendor/) |
+
+在圖鑑網站的瀏覽器主控台執行以下範例，列出火球鼠的型態和網址。載入壓縮模型時，檢視器需支援 Draco 和 WebP。
+
+```js
+const dex = await fetch('./data/dex.json').then(response => response.json())
+const entry = dex.pokemon.find(p => p.id === 155)
+console.table(entry?.forms.map(({ name, model }) => ({ name, model })) ?? [])
+```
+
+<details>
+<summary><b>使用 Python 3 在本機預覽</b></summary>
+
+```sh
+python tools/build_community.py
+python -m http.server 8793 --bind 127.0.0.1 --directory web
+```
+
+[開啟本機圖鑑](http://127.0.0.1:8793/)
+
+</details>
+
+## 常見問題
+
+**為什麼圖鑑有這隻，卻沒有模型？** 物種清單和模型索引分開維護。尚未配對可能需要修正網址或補上新素材。
+
+**下載倉庫就能全部離線使用嗎？** 內附檔案可以離線取得，外部模型與縮圖仍需連線。
+
+## 貢獻素材
+
+先核對現有素材與進行中的 PR，再依[投稿規格](web/contribute.md)建立獨立目錄，例如 `web/community/0155/my-cyndaquil/`。請附上可編輯原檔、GLB 預覽、作者、授權與重建步驟。只提交有權分享的檔案。
+
+## 來源與授權
+
+模型與型態資料來自 [Pokémon 3D API assets](https://github.com/Pokemon-3D-api/assets) 和 [api-server](https://github.com/Pokemon-3D-api/api-server)。另一個互動檢視器可參考 [showcase](https://github.com/Pokemon-3D-api/showcase)。圖鑑資料和圖片來自 [PokéAPI](https://github.com/PokeAPI/pokeapi) 與 [sprites](https://github.com/PokeAPI/sprites)，部分介紹由本專案補寫。
+
+本專案為非官方整理。角色、商標與素材權利歸各權利人所有。使用或再散布前，請分別確認[上游模型授權](web/models/LICENSE-pokemon-assets.txt)、[第三方程式授權](web/vendor/)與個別作品的使用條件。
