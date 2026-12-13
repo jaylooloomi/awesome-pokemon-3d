@@ -1,4 +1,4 @@
-import {drawRadar,typeKeys} from './radar.js';
+import {drawRadar,typeKeys} from './radar.js?v=2';
 import {renderResources} from './resources.js';
 import {codes,lang,t,typeName,regionNames,initLanguage,choose,descriptions,years,memory} from './language.js';
 import * as T from 'three';

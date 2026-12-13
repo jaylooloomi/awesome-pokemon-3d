@@ -55,3 +55,22 @@
  #viewer .controls{font-size:12px}
  #radar{padding:3px}
 }
+
+@media(prefers-reduced-motion:no-preference){
+ #radar .reveal .current{transform-box:view-box;transform-origin:128px 86px}
+ #radar .reveal:not(.revealed) .current{opacity:0}
+ #radar .revealed .current{animation:stat-expand .76s cubic-bezier(.22,.7,.29,1) both}
+ #radar .revealed .ring{animation:stat-pulse .46s ease-out}
+ #radar .revealed .ring:nth-child(2){animation-delay:70ms}
+ #radar .revealed .ring:nth-child(3){animation-delay:140ms}
+ #radar .revealed .ring:nth-child(4){animation-delay:210ms}
+ #radar .revealed .ring:nth-child(5){animation-delay:280ms}
+}
+@keyframes stat-expand{
+ from{transform:scale(0);opacity:0}
+ 35%{opacity:1}
+ to{transform:scale(1);opacity:1}
+}
+@keyframes stat-pulse{
+ 35%{stroke:var(--stat);stroke-opacity:.65}
+}

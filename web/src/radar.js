@@ -19,7 +19,18 @@ function shape(values,kind){
  const points=order.map((key,i)=>point(i,58*values[key]/255));
  return `<polygon class="${kind}" points="${points.join(' ')}"/>`;
 }
+// Wait for the chart itself to enter the viewport, especially below the mobile fold.
+const reveal='IntersectionObserver' in window?new IntersectionObserver(entries=>{
+ for(const entry of entries){
+  if(entry.intersectionRatio<.55)continue;
+  entry.target.classList.add('revealed');
+  reveal.unobserve(entry.target);
+ }
+},{threshold:.55}):null;
+
 export function drawRadar(target,data,previous,lang,clear){
+ const prior=target.querySelector('svg');
+ if(prior)reveal?.unobserve(prior);
  const [title,total,...text]=labels[lang];
  if(!data){target.textContent=text[7];return}
  const [stats,types]=data,old=previous?.data?.[0];
@@ -37,7 +48,12 @@ export function drawRadar(target,data,previous,lang,clear){
  <g fill="none" stroke="#405a6a">${grid}${axes}</g>
  ${old?shape(old,'previous'):''}${shape(stats,'current')}${captions}</svg>`;
  const description=order.map((k,i)=>text[i]+' '+stats[k]+(old?' ('+delta(stats[k]-old[k])+')':'')).join(', ');
- target.querySelector('svg').setAttribute('aria-label',description);
+ const svg=target.querySelector('svg');
+ svg.setAttribute('aria-label',description);
+ if(reveal && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+  svg.classList.add('reveal');
+  reveal.observe(svg);
+ }
  if(old){
   const button=document.createElement('button');
   const name=previous.variant||previous.p.local;
