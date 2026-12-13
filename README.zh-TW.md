@@ -112,8 +112,8 @@ python -m http.server 8793 --bind 127.0.0.1 --directory web
 
 本專案為非官方整理。角色、商標與素材權利歸各權利人所有。使用或再散布前，請分別確認[上游模型授權](web/models/LICENSE-pokemon-assets.txt)、[第三方程式授權](web/vendor/)與個別作品的使用條件。
 
-<p align="center"><a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=6"><img src="docs/images/posters/kanto-zh-TW.jpg" width="900" alt="噴火龍 · 360° 模型預覽 ✦ 跨世代搜尋"></a></p>
-
-<p align="center"><a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=155"><img src="docs/images/posters/johto-zh-TW.jpg" width="900" alt="火球鼠 · 進化路線 ✦ 六維種族值比較"></a></p>
-
-<p align="center"><a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=252"><img src="docs/images/posters/hoenn-zh-TW.jpg" width="900" alt="木守宮 · 線框檢視 ✦ GLB 模型下載"></a></p>
+<p align="center">
+  <a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=6"><img src="docs/images/posters/kanto-zh-TW.jpg" width="32%" alt="噴火龍 · 360° 模型預覽 ✦ 跨世代搜尋"></a>
+  <a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=155"><img src="docs/images/posters/johto-zh-TW.jpg" width="32%" alt="火球鼠 · 進化路線 ✦ 六維種族值比較"></a>
+  <a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=252"><img src="docs/images/posters/hoenn-zh-TW.jpg" width="32%" alt="木守宮 · 線框檢視 ✦ GLB 模型下載"></a>
+</p>

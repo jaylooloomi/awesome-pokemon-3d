@@ -112,8 +112,8 @@ python -m http.server 8793 --bind 127.0.0.1 --directory web
 
 本プロジェクトは非公式です。キャラクター、商標、素材の権利は各権利者に帰属します。再利用・再配布の前に、[素材のライセンス](web/models/LICENSE-pokemon-assets.txt)、[外部ライブラリの利用条件](web/vendor/)、各作品の条件をご確認ください。
 
-<p align="center"><a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=6"><img src="docs/images/posters/kanto-ja.jpg" width="900" alt="リザードン · 360° プレビュー ✦ 全世代を検索"></a></p>
-
-<p align="center"><a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=155"><img src="docs/images/posters/johto-ja.jpg" width="900" alt="ヒノアラシ · 進化の流れ ✦ 6つの種族値を比較"></a></p>
-
-<p align="center"><a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=252"><img src="docs/images/posters/hoenn-ja.jpg" width="900" alt="キモリ · ワイヤーフレーム表示 ✦ GLB ダウンロード"></a></p>
+<p align="center">
+  <a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=6"><img src="docs/images/posters/kanto-ja.jpg" width="32%" alt="リザードン · 360° プレビュー ✦ 全世代を検索"></a>
+  <a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=155"><img src="docs/images/posters/johto-ja.jpg" width="32%" alt="ヒノアラシ · 進化の流れ ✦ 6つの種族値を比較"></a>
+  <a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=252"><img src="docs/images/posters/hoenn-ja.jpg" width="32%" alt="キモリ · ワイヤーフレーム表示 ✦ GLB ダウンロード"></a>
+</p>

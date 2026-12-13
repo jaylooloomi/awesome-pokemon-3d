@@ -110,8 +110,8 @@ python -m http.server 8793 --bind 127.0.0.1 --directory web
 
 비공식 프로젝트입니다. 캐릭터, 상표와 자료의 권리는 각 권리자에게 있습니다. 재사용 및 재배포 전에 [모델 라이선스](web/models/LICENSE-pokemon-assets.txt), [외부 라이브러리 이용 조건](web/vendor/)과 개별 작품의 조건을 확인하세요.
 
-<p align="center"><a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=6"><img src="docs/images/posters/kanto-ko.jpg" width="900" alt="리자몽 · 360° 모델 보기 ✦ 전 세대 검색"></a></p>
-
-<p align="center"><a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=155"><img src="docs/images/posters/johto-ko.jpg" width="900" alt="브케인 · 진화 경로 ✦ 여섯 가지 종족값 비교"></a></p>
-
-<p align="center"><a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=252"><img src="docs/images/posters/hoenn-ko.jpg" width="900" alt="나무지기 · 와이어프레임 보기 ✦ GLB 다운로드"></a></p>
+<p align="center">
+  <a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=6"><img src="docs/images/posters/kanto-ko.jpg" width="32%" alt="리자몽 · 360° 모델 보기 ✦ 전 세대 검색"></a>
+  <a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=155"><img src="docs/images/posters/johto-ko.jpg" width="32%" alt="브케인 · 진화 경로 ✦ 여섯 가지 종족값 비교"></a>
+  <a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=252"><img src="docs/images/posters/hoenn-ko.jpg" width="32%" alt="나무지기 · 와이어프레임 보기 ✦ GLB 다운로드"></a>
+</p>
