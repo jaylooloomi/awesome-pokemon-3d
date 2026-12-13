@@ -197,7 +197,7 @@ async function start(){
    const factor=1.36/Math.max(...box.getSize(new T.Vector3()).toArray());
    root=new T.Group();root.add(scene);root.scale.setScalar(factor);
    root.position.copy(box.getCenter(new T.Vector3())).multiplyScalar(-factor);world.add(root);
-   inspect(scene,src);measure();view(-32);msg.hidden=true;
+   inspect(scene,src);measure();view(current.id===155 ? 90 : -32);msg.hidden=true;
    stage.classList.add('scanning');orbit.disabled=false;
    readyAt=performance.now()+1150;schedule();
   }catch(e){if(token===serial){msg.textContent=t('載入失敗，請重新點選或查看 GLB 來源');if(phone.matches){
