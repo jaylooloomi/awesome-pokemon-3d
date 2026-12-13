@@ -17,8 +17,6 @@
   <a href="README.ko.md"><img src="docs/images/badges/ko.svg" alt="한국어" height="20"></a>
 </p>
 
-<p align="center"><a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=6"><img src="docs/images/posters/kanto-zh-CN.jpg" width="900" alt="喷火龙 · 360° 模型预览 ✦ 跨世代搜索"></a></p>
-
 **在浏览器打开 3D 宝可梦图鉴。** 找到你喜欢的宝可梦，转一圈看细节、比较进化前后的能力值。有模型的话，还能下载 GLB。不用安装。
 
 **[打开 3D 图鉴 →](https://jaylooloomi.github.io/awesome-pokemon-3d/)** · [试看火球鼠](https://jaylooloomi.github.io/awesome-pokemon-3d/?id=155)
@@ -56,8 +54,6 @@
 
 ## 比较种族值
 
-<p align="center"><a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=155"><img src="docs/images/posters/johto-zh-CN.jpg" width="900" alt="火球鼠 · 进化路线 ✦ 六项种族值对比"></a></p>
-
 点击进化路线中的另一只宝可梦。实线是目前形态，虚线是上一次选取的对象。六轴统一使用 0 到 255 的刻度，能力旁的正负数代表差值。[PokéAPI 数据](web/data/stats.json) · [更新脚本](tools/build_stats.py)
 
 ## 如何准备 3D 打印
@@ -69,8 +65,6 @@
 3. 在切片软件逐层预览，确认支撑与接地面。分享文件或贩售成品前请确认来源授权。
 
 ## 素材索引
-
-<p align="center"><a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=252"><img src="docs/images/posters/hoenn-zh-CN.jpg" width="900" alt="木守宫 · 线框查看 ✦ 下载 GLB 模型"></a></p>
 
 全国图鉴编号串起名称、缩略图、进化数据和各种形态。目前收录第 1 至 9 世代共 **1,025 个物种**，**1,322 个上游 GLB 路径**包含同一物种的不同形态。仓库内附 **35 个 GLB**，其余已匹配模型按需连接加载。
 
@@ -117,3 +111,9 @@ python -m http.server 8793 --bind 127.0.0.1 --directory web
 模型与形态数据来自 [Pokémon 3D API assets](https://github.com/Pokemon-3D-api/assets) 和 [api-server](https://github.com/Pokemon-3D-api/api-server)。另一个交互查看器可参考 [showcase](https://github.com/Pokemon-3D-api/showcase)。图鉴数据和图片来自 [PokéAPI](https://github.com/PokeAPI/pokeapi) 与 [sprites](https://github.com/PokeAPI/sprites)，部分介绍由本项目补写。
 
 本项目为非官方整理。角色、商标与素材权利归各权利人所有。使用或再散布前，请分别确认[上游模型授权](web/models/LICENSE-pokemon-assets.txt)、[第三方程序授权](web/vendor/)与个别作品的使用条件。
+
+<p align="center"><a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=6"><img src="docs/images/posters/kanto-zh-CN.jpg" width="900" alt="喷火龙 · 360° 模型预览 ✦ 跨世代搜索"></a></p>
+
+<p align="center"><a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=155"><img src="docs/images/posters/johto-zh-CN.jpg" width="900" alt="火球鼠 · 进化路线 ✦ 六项种族值对比"></a></p>
+
+<p align="center"><a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=252"><img src="docs/images/posters/hoenn-zh-CN.jpg" width="900" alt="木守宫 · 线框查看 ✦ 下载 GLB 模型"></a></p>

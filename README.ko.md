@@ -17,8 +17,6 @@
   <a href="README.ko.md"><img src="docs/images/badges/ko.svg" alt="한국어" height="20"></a>
 </p>
 
-<p align="center"><a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=6"><img src="docs/images/posters/kanto-ko.jpg" width="900" alt="리자몽 · 360° 모델 보기 ✦ 전 세대 검색"></a></p>
-
 **브라우저에서 바로 여는 3D 포켓몬 도감입니다.** 좋아하는 포켓몬을 찾아 모델을 돌려 보고, 진화 전후의 종족값을 비교하세요. 모델이 있으면 GLB 파일도 다운로드할 수 있습니다. 별도 설치는 필요 없습니다.
 
 **[3D 도감 열기 →](https://jaylooloomi.github.io/awesome-pokemon-3d/)** · [브케인 보기](https://jaylooloomi.github.io/awesome-pokemon-3d/?id=155)
@@ -56,8 +54,6 @@
 
 ## 종족값 비교
 
-<p align="center"><a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=155"><img src="docs/images/posters/johto-ko.jpg" width="900" alt="브케인 · 진화 경로 ✦ 여섯 가지 종족값 비교"></a></p>
-
 진화 경로에서 다른 포켓몬을 선택하세요. 실선은 현재 모습, 점선은 직전에 선택한 포켓몬을 나타냅니다. 여섯 축의 범위는 모두 0부터 255까지이며 숫자 옆에 차이가 표시됩니다. [PokéAPI 데이터](web/data/stats.json) · [갱신 스크립트](tools/build_stats.py)
 
 ## 3D 프린팅 준비
@@ -69,8 +65,6 @@
 3. 슬라이서에서 각 층과 지지대를 확인합니다. 파일 공유나 출력물 판매 전에는 이용 조건을 확인하세요.
 
 ## 자료 색인
-
-<p align="center"><a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=252"><img src="docs/images/posters/hoenn-ko.jpg" width="900" alt="나무지기 · 와이어프레임 보기 ✦ GLB 다운로드"></a></p>
 
 | 자료 | 파일 |
 | --- | --- |
@@ -115,3 +109,9 @@ python -m http.server 8793 --bind 127.0.0.1 --directory web
 모델과 모습별 데이터는 [Pokémon 3D API assets](https://github.com/Pokemon-3D-api/assets)와 [api-server](https://github.com/Pokemon-3D-api/api-server)에서 가져왔습니다. 다른 뷰어 예제는 [showcase](https://github.com/Pokemon-3D-api/showcase)에서 확인할 수 있습니다. 도감과 이미지의 출처는 [PokéAPI](https://github.com/PokeAPI/pokeapi)와 [sprites](https://github.com/PokeAPI/sprites)이며 일부 설명은 직접 보완했습니다.
 
 비공식 프로젝트입니다. 캐릭터, 상표와 자료의 권리는 각 권리자에게 있습니다. 재사용 및 재배포 전에 [모델 라이선스](web/models/LICENSE-pokemon-assets.txt), [외부 라이브러리 이용 조건](web/vendor/)과 개별 작품의 조건을 확인하세요.
+
+<p align="center"><a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=6"><img src="docs/images/posters/kanto-ko.jpg" width="900" alt="리자몽 · 360° 모델 보기 ✦ 전 세대 검색"></a></p>
+
+<p align="center"><a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=155"><img src="docs/images/posters/johto-ko.jpg" width="900" alt="브케인 · 진화 경로 ✦ 여섯 가지 종족값 비교"></a></p>
+
+<p align="center"><a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=252"><img src="docs/images/posters/hoenn-ko.jpg" width="900" alt="나무지기 · 와이어프레임 보기 ✦ GLB 다운로드"></a></p>
