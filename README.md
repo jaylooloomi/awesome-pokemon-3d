@@ -112,8 +112,14 @@ Models and metadata come from [Pokémon 3D API assets](https://github.com/Pokemo
 
 Unofficial fan project. Pokémon characters, trademarks and assets belong to their respective owners. Review the [upstream asset license](web/models/LICENSE-pokemon-assets.txt), [third-party notices](web/vendor/) and each work’s terms before reuse or redistribution.
 
-<p align="center"><a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=6"><img src="docs/images/posters/kanto-en.jpg" width="900" alt="Charizard · 360° previews ✦ Search all generations"></a></p>
+<p align="center">
+  <a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=6"><img src="docs/images/posters/kanto-en.jpg" width="32%" alt="Charizard · 360° previews ✦ Search all generations"></a>
+  <a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=155"><img src="docs/images/posters/johto-en.jpg" width="32%" alt="Cyndaquil · Follow evolutions ✦ Compare base stats"></a>
+  <a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=252"><img src="docs/images/posters/hoenn-en.jpg" width="32%" alt="Treecko · Inspect wireframes ✦ Download GLBs"></a>
+</p>
 
-<p align="center"><a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=155"><img src="docs/images/posters/johto-en.jpg" width="900" alt="Cyndaquil · Follow evolutions ✦ Compare base stats"></a></p>
-
-<p align="center"><a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=252"><img src="docs/images/posters/hoenn-en.jpg" width="900" alt="Treecko · Inspect wireframes ✦ Download GLBs"></a></p>
+<p align="center">
+  <a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=6"><img src="docs/images/posters/kanto-original-en.jpg" width="32%" alt="Charizard · 360° previews ✦ Search all generations"></a>
+  <a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=155"><img src="docs/images/posters/johto-original-en.jpg" width="32%" alt="Cyndaquil · Follow evolutions ✦ Compare base stats"></a>
+  <a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=252"><img src="docs/images/posters/hoenn-original-en.jpg" width="32%" alt="Treecko · Inspect wireframes ✦ Download GLBs"></a>
+</p>
