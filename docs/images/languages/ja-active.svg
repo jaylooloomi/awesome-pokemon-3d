@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="94" height="22" viewBox="0 0 94 22" role="img" aria-label="日本語">
+  <rect width="94" height="22" rx="4" fill="#ffda56"/>
+  <path d="M4 0H26V22H4Q0 22 0 18V4Q0 0 4 0" fill="#102330"/>
+  <g fill="none" stroke="#ffda56" stroke-width="1.15">
+    <circle cx="13" cy="11" r="7"/><ellipse cx="13" cy="11" rx="3" ry="7"/><path d="M6 11H20M7.5 7.2Q13 9 18.5 7.2M7.5 14.8Q13 13 18.5 14.8"/>
+  </g>
+  <text x="60" y="15.3" text-anchor="middle" font-family="Verdana,Arial,sans-serif" font-size="12" font-weight="600" fill="#08151f">日本語</text>
+</svg>
