@@ -1,3 +1,4 @@
+import {drawRadar,typeKeys} from './radar.js';
 import {renderResources} from './resources.js';
 import {codes,lang,t,typeName,regionNames,initLanguage,choose,descriptions,years,memory} from './language.js';
 import * as T from 'three';
@@ -18,7 +19,7 @@ async function start(){
  }
  const draw=()=>renderer.render(world,camera);
  const $=id=>document.getElementById(id);
- const [snapshot,available,species,community,types,lineage,translations]=await Promise.all(['dex.json','availability.json','species.json','community/index.json','types.json','lineage.json','translations.json'].map(u=>fetch(u.startsWith('community/')?u:'data/'+u).then(r=>r.json())));
+ const [snapshot,available,species,community,types,lineage,translations,stats]=await Promise.all(['dex.json','availability.json','species.json','community/index.json','types.json','lineage.json','translations.json','stats.json'].map(u=>fetch(u.startsWith('community/')?u:'data/'+u).then(r=>r.json())));
  const phone=matchMedia('(max-width:767px), (max-width:960px) and (max-height:500px)');
  const body=document.body;
  let listScroll=0;
@@ -145,7 +146,25 @@ async function start(){
     for(const v of Object.values(mat))if(v?.isTexture)v.dispose();mat.dispose();
   }});
  }
+ let previous=null,selectedData;
+ function chart(){
+  drawRadar($('radar'),selectedData,previous,lang,()=>{previous=null;chart()});
+ }
+ function updateStats(f){
+  const path=f?.model.slice(base.length);
+  const standard=!f || f.community || /^(regular|shiny|gmax)$/.test(f.formName);
+  selectedData=Object.hasOwn(stats,path)?stats[path]:standard?stats[current.id]:null;
+  const keys=selectedData?.[1].map(n=>typeKeys[n])||types[current.id];
+  current.labels=keys.map(typeName);
+  const colors={'草':'#248655','水':'#2379af','火':'#b34829','毒':'#8850ac','飛行':'#465ca4','電':'#947412'};
+  $('types').replaceChildren(...keys.map(t=>{
+   const chip=document.createElement('span');chip.textContent=typeName(t);chip.style.background=colors[t]||'#486478';return chip;
+  }));
+  chart();
+  if(!pro)description.play(current);
+ }
  async function show(f){
+  updateStats(f);
   axes.visible=false;materials.clear();modelUrl=null;$('getModel').disabled=$('download').disabled=true;$('meshes').textContent=$('tri').textContent='—';
   const token=++serial;vertices=null;
   cancelAnimationFrame(tickId);stage.classList.remove('scanning');
@@ -193,13 +212,10 @@ async function start(){
   const s=(f.formName+' '+f.name).toLowerCase();
   return !filter|| (filter==='region'?/alolan|galar|hisuian|paldea/.test(s):filter==='regular'?f.formName==='regular':s.includes(filter));
  }
- function select(p){
-  current=p;family(p);if(!pro)description.play(p);
+ function select(p,compare=null){
+  previous=compare;
+  current=p;family(p);
   $('english').textContent=lang===2?'':p.en;
-  const colors={'草':'#248655','水':'#2379af','火':'#b34829','毒':'#8850ac','飛行':'#465ca4','電':'#947412'};
-  $('types').replaceChildren(...(types[p.id]||[]).map(t=>{
-   const chip=document.createElement('span');chip.textContent=typeName(t);chip.style.background=colors[t]||'#486478';return chip;
-  }));
   document.title=p.local+' · Pokémon 3D CAD';$('title').textContent=p.local;$('number').textContent='#'+String(p.id).padStart(4,'0');
   $('forms').replaceChildren(...p.valid.map((f,i)=>new Option(f.formName==='regular'?t('一般型態'):f.formName==='shiny'?t('色違'):f.name,i)));
   $('forms').selectedIndex=Math.max(0,p.valid.findIndex(matches));
@@ -229,7 +245,7 @@ async function start(){
   $('route').append(b);return {b,x,y,name};
  });
  $('track').setAttribute('d',stops.map(({x,y},i)=>i?' C '+(x-76)+' '+stops[i-1].y+' '+(x-76)+' '+y+' '+x+' '+y:'M '+x+' '+y).join(''));
- function changeGen(n,p){
+ function changeGen(n,p,compare=null){
   listScroll=0;gen=n;$('query').value='';$('kind').value='';
   $('memory').textContent=memory(n-1);
   for(const [i,{b}] of stops.entries()){
@@ -244,7 +260,7 @@ async function start(){
   $('region').textContent=regions[n-1]+['圖鑑','图鉴',' Dex','図鑑','도감'][lang];$('badge').textContent='GEN '+String(n).padStart(2,'0');
   const entries=records.filter(r=>r.gen===gen);
   p=p||entries.find(r=>starters.has(r.id))||entries[0];
-  list();select(p);reveal();
+  list();select(p,compare);reveal();
  }
  function list(){
   filter=$('kind').value;
@@ -285,9 +301,10 @@ async function start(){
  const byId=new Map(records.map(p=>[p.id,p]));
  function merge(data){
   for(const row of data){
-   const p=byId.get(row.id);
-   if(!p)continue;
    for(const f of row.forms||[]){
+    // Upstream stores Galarian Weezing under Koffing's number.
+    const p=byId.get(f.model?.endsWith('/galar/109.glb')?110:row.id);
+    if(!p)continue;
     if(!f.model?.startsWith(base)||!paths.has(f.model.slice(base.length))||p.valid.some(v=>v.model===f.model))continue;
     p.valid.push({name:f.name,model:f.model,formName:f.formName});
     if(current===p){
@@ -298,6 +315,7 @@ async function start(){
   }
  }
  merge(snapshot.pokemon);
+ for(const p of records)p.valid.sort((a,b)=>Number(b.formName==='regular')-Number(a.formName==='regular'));
  for(const item of community){
   const prefix='./community/'+item.directory+'/';
   byId.get(item.id)?.valid.push({...item,community:true,name:'社群 · '+item.title,
@@ -380,7 +398,18 @@ async function start(){
     img.alt='';img.onerror=()=>img.hidden=true;
     img.src=thumb(n);
     b.setAttribute('aria-pressed',n===p.id);
-    b.append(img,entry.local);b.onclick=()=>{changeGen(entry.gen,entry);if(phone.matches)window.scrollTo(0,0)};
+    b.append(img,entry.local);b.onclick=()=>{
+     const form=current.valid[$('forms').selectedIndex];
+     const variant=form && !['regular','shiny'].includes(form.formName);
+     const compare=entry!==current && selectedData?{p:current,data:selectedData,variant:variant?form.name:null}:null;
+     changeGen(entry.gen,entry,compare);
+     if(pro)setMode(false);
+     if(phone.matches){
+      $('preview').setAttribute('aria-pressed',true);
+      $('inspect').setAttribute('aria-pressed',false);
+     }
+     $('radar').scrollIntoView({block:'nearest'});
+    };
     if(row.childElementCount)row.append('→');
     row.append(b);
    }
@@ -425,7 +454,9 @@ async function start(){
  localize();
  $('locale').onchange=e=>{
   localStorage.dexLanguage=e.target.value;choose(e.target.value);localize();
-  changeGen(current.gen,current);
+  const index=$('forms').selectedIndex;
+  changeGen(current.gen,current,previous);
+  if(index>0){$('forms').selectedIndex=index;show(current.valid[index])}
  };
  function route(){
   menu(false);

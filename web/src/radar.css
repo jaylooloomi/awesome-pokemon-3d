@@ -1,0 +1,57 @@
+#details{position:absolute;right:2.6%;top:max(23%,102px);bottom:14%;width:26%;display:flex;flex-direction:column;gap:6px;z-index:1}
+.pro #details,#viewer:fullscreen #details,#viewer.expanded #details{display:none}
+#viewer #details #bio{position:static;order:0;width:100%;max-height:42%;min-height:0;flex-shrink:0;font-size:clamp(12px,1.5cqw,16px);padding:.5em .8em}
+#bioTitle,#skip{display:inline;margin-right:.5em}
+#skip{margin-left:.5em}
+#radar{min-height:0;flex:0 1 auto;display:flex;flex-direction:column;align-items:stretch;background:#081b29b8;border:1px solid #315063;border-radius:12px;padding:6px;font-size:clamp(12px,1.45cqw,15px)}
+.statTitle{display:flex;justify-content:space-between;gap:4px;padding:0 4px}
+.statTitle b,#radar .value{color:var(--stat);fill:var(--stat)}
+#radar svg{flex:1 1 auto;width:100%;min-height:0}
+#radar text{fill:#ecf7ff;text-anchor:middle;font:bold 15px "Segoe UI",sans-serif}
+#radar .difference{fill:#fff;font-size:13px}
+#radar .previous{stroke:white;stroke-width:2;stroke-dasharray:4 3;fill:none}
+#radar .current{fill:var(--stat);fill-opacity:.35;stroke:var(--stat);stroke-width:2}
+#radar button{font-size:12px;padding:2px 6px;align-self:center}
+@media(min-width:768px) and (max-width:1100px) and (min-height:501px){
+ body:not(.pro) #viewer:not(:fullscreen){height:calc(var(--panel) + 345px);--bar:411px}
+ #viewer .controls{bottom:345px;height:66px}
+ .pro #viewer .controls{bottom:104px}
+ #viewer .plate{bottom:415px;height:8%}
+ #viewer .hint{bottom:420px}
+ #details{inset:auto 2% 8px;width:96%;height:330px}
+ #viewer #details #bio{max-height:94px}
+ #radar{flex:1}
+}
+@media(max-width:767px),(max-width:960px) and (max-height:500px){
+ #details{position:static;order:2;width:100%;height:auto;display:flex;gap:12px}
+ #viewer #details #bio{max-height:none;min-height:76px;font-size:14px}
+ #radar{display:flex;padding:14px;font-size:15px}
+ #radar svg{height:auto;flex:none;max-height:255px}
+ #radar button{min-height:44px}
+ .statTitle{flex-direction:row;align-self:stretch}
+}
+
+/* Fit the desktop workspace without disabling scrolling for short windows. */
+@media(min-width:1101px){
+ html:has(body:not(.showLibrary)){scrollbar-gutter:auto;scrollbar-width:none}
+ html:has(body:not(.showLibrary))::-webkit-scrollbar{display:none}
+ body{--head:clamp(58px,8dvh,84px);--map:clamp(145px,20dvh,270px)}
+ header{height:var(--head)}
+ #route{height:var(--map)}
+ main{--panel:clamp(363px,calc(100dvh - var(--head) - var(--map) - 170px),670px);row-gap:32px}
+ .family{margin-top:0;padding-block:8px}
+ #evolution{max-height:54px;overflow:auto;scrollbar-width:thin}
+ .path{min-height:54px}
+ #viewer .versions{top:3%}
+ #details{top:max(21%,96px)}
+}
+@media(min-width:1101px) and (max-height:850px){
+ body{font-size:14px;--head:56px;--map:144px}
+ #route{font-size:12px}
+ #memory{height:36px}
+ aside{gap:8px}
+ #viewer .versions>*{min-height:30px}
+ #viewer #details #bio{max-height:34%;line-height:1.35}
+ #viewer .controls{font-size:12px}
+ #radar{padding:3px}
+}

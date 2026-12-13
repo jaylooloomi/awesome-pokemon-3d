@@ -9,7 +9,7 @@
   <a href="web/data/species.json"><img src="https://img.shields.io/badge/species-1%2C025-ffda56" alt="1,025 species"></a>
   <a href="web/data/availability.json"><img src="https://img.shields.io/badge/GLB_paths-1%2C322-49cfc2" alt="1,322 indexed GLB paths"></a>
   <a href="web/models/"><img src="https://img.shields.io/badge/bundled_GLBs-35-blue" alt="35 bundled GLBs"></a>
-  <a href="README.md"><img src="https://img.shields.io/badge/English-green" alt="English"></a>
+  <a href="README.md">English</a> · <b>繁體中文</b> · <a href="README.ja.md">日本語</a>
 </p>
 
 <p align="center">
@@ -43,6 +43,10 @@
 | #0252 | [木守宮 Treecko](https://jaylooloomi.github.io/awesome-pokemon-3d/?id=252) | [252.glb](https://jaylooloomi.github.io/awesome-pokemon-3d/models/252.glb) |
 
 <p align="center"><img src="docs/images/inspect.jpg" width="900" alt="火球鼠線框與網格資料"></p>
+
+## 比較種族值
+
+點選進化路線中的另一隻寶可夢。實線是目前型態，虛線是上一次選取的對象。六軸統一使用 0 到 255 的刻度，能力旁的正負數代表差值。[PokéAPI 數據](web/data/stats.json) · [更新腳本](tools/build_stats.py)
 
 ## 如何準備 3D 列印
 

@@ -213,9 +213,9 @@ header .global{position:absolute;left:50%;transform:translateX(-50%);width:clamp
 #allSearch::placeholder{color:#a0b5c4}
 #allSearch:focus{outline:1px solid var(--mint);background:#142935}
 .languages{margin-left:auto;position:relative}
-.languages svg{left:3px;stroke:#95b8c9}
+.languages svg{left:12px;stroke:#95b8c9}
 
-#locale{appearance:none;padding:0 19px 0 26px;color:#d3e6ed;background:none;height:40px;min-width:96px}
+#locale{appearance:none;padding:0 19px 0 36px;color:#d3e6ed;background:none;height:40px;min-width:96px}
 #locale option{background:#102331}
 header .switch{margin-left:0}
 @media(min-width:1181px) and (max-width:1420px){header{gap:.9vw}header .switch button{padding:.5em .7em}header .submit{padding:.65em 1em}header .brand{font-size:1.43em}}
@@ -280,7 +280,7 @@ header .submit{padding:.7em 1em}
 
 .tabs a{width:6.2em;justify-content:center}
 .tabs{gap:.3em}
-.languages,#locale{width:128px}
+.languages,#locale{width:138px}
 header .switch button{flex:0 0 82px;padding-inline:0}
 #kind{width:clamp(96px,9vw,144px)}
 .controls button[data-angle]{width:6.3em;padding-inline:0}
@@ -292,7 +292,7 @@ header .switch button{flex:0 0 82px;padding-inline:0}
 .path button{width:12em;justify-content:center}
 @media(max-width:1200px){.tabs a{width:5.6em}header .brand em{display:none}}
 @media(max-width:960px){.controls button[data-angle]{width:5em}.path button{width:auto}}
-@media(max-width:600px){header .switch button{flex-basis:65px}.languages,#locale{width:112px}#kind{width:93px}.heading{height:2.5em}}
+@media(max-width:600px){header .switch button{flex-basis:65px}.languages,#locale{width:124px}#kind{width:93px}.heading{height:2.5em}}
 @media(min-width:961px){
  .family h2{flex:0 0 7em}
  #memory{height:42px}

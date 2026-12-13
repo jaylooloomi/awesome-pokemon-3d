@@ -9,7 +9,7 @@
   <a href="web/data/species.json"><img src="https://img.shields.io/badge/species-1%2C025-ffda56" alt="1,025 species"></a>
   <a href="web/data/availability.json"><img src="https://img.shields.io/badge/GLB_paths-1%2C322-49cfc2" alt="1,322 indexed GLB paths"></a>
   <a href="web/models/"><img src="https://img.shields.io/badge/bundled_GLBs-35-blue" alt="35 bundled GLBs"></a>
-  <a href="README.zh-TW.md"><img src="https://img.shields.io/badge/繁體中文-green" alt="繁體中文"></a>
+  <b>English</b> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.ja.md">日本語</a>
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@
   <a href="web/contribute.md">Contribute</a>
 </p>
 
-<p align="center"><a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=155"><img src="docs/images/explore.jpg" width="900" alt="Cyndaquil in the Johto Pokédex with its evolution line"></a><br><sub>Select the image to explore Cyndaquil in 3D.</sub></p>
+<p align="center"><a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=155"><img src="docs/images/explore-en.jpg" width="900" alt="Cyndaquil in the Johto Pokédex with its evolution line"></a><br><sub>Select the image to explore Cyndaquil in 3D.</sub></p>
 
 ## Use cases
 
@@ -42,7 +42,11 @@ Open a preview, choose an available form and rotate or zoom. On desktop, open **
 | #0025 | [Pikachu](https://jaylooloomi.github.io/awesome-pokemon-3d/?id=25) | [025.glb](https://jaylooloomi.github.io/awesome-pokemon-3d/models/025.glb) |
 | #0252 | [Treecko](https://jaylooloomi.github.io/awesome-pokemon-3d/?id=252) | [252.glb](https://jaylooloomi.github.io/awesome-pokemon-3d/models/252.glb) |
 
-<p align="center"><img src="docs/images/inspect.jpg" width="900" alt="Cyndaquil wireframe and mesh statistics"></p>
+<p align="center"><img src="docs/images/inspect-en.jpg" width="900" alt="Cyndaquil wireframe and mesh statistics"></p>
+
+## Compare base stats
+
+Choose another stage in the evolution line. The solid polygon shows the selected form and the dashed outline shows your previous selection. Each axis runs from 0 to 255. Numbers beside the stats show the change. [PokéAPI data](web/data/stats.json) · [Refresh script](tools/build_stats.py)
 
 ## Preparing a 3D print
 

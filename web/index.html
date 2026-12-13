@@ -1,7 +1,8 @@
 <!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Pokémon 3D CAD</title>
-<link rel="stylesheet" href="src/styles.css?v=2">
+<link rel="stylesheet" href="src/styles.css?v=3">
 <link rel="stylesheet" href="src/mobile.css">
+<link rel="stylesheet" href="src/radar.css">
 <script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
 <header><a href="./" class="brand"><i></i>Pokémon <em>3D CAD</em></a>
 <nav class="tabs"><a id="dexTab" href="#dex" aria-current="page">全國圖鑑</a><a href="#resources" id="libraryBtn">資源庫</a></nav>
@@ -21,7 +22,8 @@
 <div class="info"><strong id="number"></strong><h1 id="title"></h1><div id="english"></div><div id="types"></div></div>
 <div class="versions"><div class="dropdown"><select id="forms" aria-label="選擇型態"></select></div><button id="orbit">自動環繞</button></div>
 <button id="getModel" class="mobile" disabled>下載 GLB 原檔</button>
-<button id="bio" type="button"><span id="bioTitle"></span><span id="words" aria-hidden="true"></span><small id="skip">顯示全文</small></button>
+<div id="details"><button id="bio" type="button"><span id="bioTitle"></span><span id="words" aria-hidden="true"></span><small id="skip">顯示全文</small></button>
+<section id="radar" aria-live="polite"></section></div>
 <label class="hint">360° <input type="range" min="-180" max="180" value="-32" aria-label="水平旋轉"><small>拖曳旋轉 · 滾輪縮放</small></label>
 <div class="controls"><button data-angle="0">正面</button><button data-angle="90">側面</button><button data-angle="180">背面</button><button data-angle="-32">重設</button><div id="credit"></div><button id="full" aria-label="全螢幕">⛶</button></div>
 <section id="inspector" aria-label="模型檢視器">
@@ -44,5 +46,5 @@
 <h2 id="contribute">Pokémon 3D CAD</h2><p>先核對現有素材，再用自己的工具或 agent 製作。每件作品需附可編輯原始檔、GLB 預覽、作者與授權，透過 PR 提交。<a href="./contribute.md">閱讀投稿規格 ↗</a></p>
 <div id="filters"></div><div id="list"></div>
 <footer>非官方整理。程式授權與角色素材使用權各自獨立，使用前請查看各來源說明。</footer>
-</section><script type="module" src="src/app.js?v=3"></script></html>
+</section><script type="module" src="src/app.js?v=4"></script></html>
 
