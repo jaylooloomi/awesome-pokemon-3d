@@ -25,7 +25,7 @@
 - **看模型、比能力值：** 旋轉、縮放；桌面專業模式還能看線框與網格統計。
 - **取得 GLB：** 有配對模型即可下載，也能從 [JSON 模型索引](web/data/dex.json) 查對應檔案。重用前請先看[來源與授權說明](#來源與授權)。
 
-<p align="center"><a href="docs/media/pokemon-3d-intro-zh-TW.mp4"><img src="docs/media/pokemon-3d-demo-zh-TW.gif" width="720" alt="動態示範：時間軸從關都滑到預告，火球鼠顯示進化路線，模型 360° 旋轉並切換正面、側面、背面，最後專業模式顯示線框"></a><br><sub>▶ 點圖看有配樂的完整影片</sub></p>
+<p align="center"><a href="docs/media/pokemon-3d-intro-zh-TW.mp4"><img src="docs/media/pokemon-3d-demo-zh-TW.gif" width="720" alt="動態示範：時間軸從關都滑到帕底亞，火球鼠顯示進化路線，模型 360° 旋轉並切換正面、側面、背面，最後專業模式顯示線框"></a><br><sub>▶ 點圖看有配樂的完整影片</sub></p>
 
 **收錄範圍：** 1,025 種圖鑑條目、1,322 筆 GLB 路徑（含不同型態），其中 35 個 GLB 隨附於倉庫。不是每種寶可夢都有模型，GLB 也不是可直接列印的 STL／3MF。
 
