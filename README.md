@@ -25,6 +25,8 @@
 - **Inspect and compare:** Rotate or zoom the model, compare base stats, and use desktop Studio for wireframe and mesh counts.
 - **Get a GLB:** Download a matched model or resolve a form through the [JSON model index](web/data/dex.json). Check the [source and reuse terms](#credits-and-licensing) first.
 
+<p align="center"><a href="docs/media/pokemon-3d-intro-en.mp4"><img src="docs/media/pokemon-3d-demo-en.gif" width="720" alt="Animated demo: the timeline sweeps from Kanto to Soon, Cyndaquil shows its evolution line, the model spins 360° and switches Front, Side and Back, then Studio shows its wireframe"></a><br><sub>▶ Click for the full video with music</sub></p>
+
 **Coverage:** 1,025 species listed · 1,322 indexed GLB paths (including alternate forms) · 35 GLBs bundled. Not every species has a model, and GLBs are not print-ready STL/3MF files.
 
 <p align="center"><a href="https://jaylooloomi.github.io/awesome-pokemon-3d/?id=155"><img src="docs/images/explore-en.jpg" width="900" alt="Cyndaquil in the Johto Pokédex with its evolution line"></a><br><sub>Select the image to explore Cyndaquil in 3D.</sub></p>
